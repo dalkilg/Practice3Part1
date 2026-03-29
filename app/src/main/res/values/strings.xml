@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Practice3Part1</string>
+    <string name="categories_title">Категории продуктов</string>
+    <string name="other_tasks_title">Остальные обязательные экраны</string>
+    <string name="category_items_title">Список категории: %1$s</string>
+    <string name="input_hint_new_item">Введите новый элемент</string>
+    <string name="button_add">Добавить</string>
+    <string name="button_remove_selected">Удалить выбранные</string>
+    <string name="button_open_recycler">Открыть RecyclerView Activity</string>
+    <string name="button_open_scroll">Открыть ScrollView Activity</string>
+    <string name="button_open_spinner">Открыть Spinner Activity</string>
+    <string name="editable_category_label">Редактирование включено только для категории Яблоки</string>
+    <string name="non_editable_category_label">Для этой категории доступен только просмотр списка</string>
+    <string name="recycler_title">RecyclerView: картинка + текст</string>
+    <string name="scroll_title">ScrollView с TextView и EditText</string>
+    <string name="spinner_title">Spinner (выпадающий список)</string>
+    <string name="selected_spinner_item">Вы выбрали: %1$s</string>
+
+    <string-array name="product_categories">
+        <item>Яблоки</item>
+        <item>Груши</item>
+        <item>Апельсины</item>
+    </string-array>
+
+    <string-array name="apple_items">
+        <item>Антоновка</item>
+        <item>Гала</item>
+        <item>Гренни Смит</item>
+        <item>Фуджи</item>
+    </string-array>
+
+    <string-array name="pear_items">
+        <item>Конференция</item>
+        <item>Дюшес</item>
+        <item>Пакхам</item>
+    </string-array>
+
+    <string-array name="orange_items">
+        <item>Вашингтон Навел</item>
+        <item>Валенсия</item>
+        <item>Кара-Кара</item>
+    </string-array>
+
+    <string-array name="spinner_values">
+        <item>Java</item>
+        <item>Kotlin</item>
+        <item>Android Studio</item>
+        <item>XML Layout</item>
+    </string-array>
+</resources>
